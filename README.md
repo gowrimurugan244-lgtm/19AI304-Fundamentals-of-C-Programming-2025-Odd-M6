@@ -33,7 +33,11 @@ To develop a C program using the static storage class in a function with a param
 ### Step 8:
   Stop
 # Program:
+<img width="1441" height="618" alt="WhatsApp Image 2026-12-20 at 1 25 09 PM" src="https://github.com/user-attachments/assets/6729245d-a64c-4624-bf0d-c4824044d076" />
+
 # Output:
+<img width="1441" height="618" alt="WhatsApp Image 2026-12-20 at 1 25 09 PM" src="https://github.com/user-attachments/assets/a89f80cb-cd0f-4ef8-a019-434f36991d2c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -79,7 +83,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="767" height="982" alt="WhatsApp Image 2026-12-20 at 1 25 09 PM" src="https://github.com/user-attachments/assets/46ccc65a-429d-4382-b9d5-2413e0c4afb1" />
+
 # Output:
+<img width="767" height="982" alt="WhatsApp Image 2026-12-20 at 1 25 09 PM" src="https://github.com/user-attachments/assets/6501891d-d9be-47e5-9df0-62fab7e3bb1a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -123,7 +131,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1237" height="832" alt="WhatsApp Image 2026-12-20 at 1 25 10 PM" src="https://github.com/user-attachments/assets/8b29d24a-0338-4f6a-8a50-632ba0082899" />
+
 # Output:
+<img width="1237" height="832" alt="WhatsApp Image 2026-12-20 at 1 25 10 PM" src="https://github.com/user-attachments/assets/3a1700a7-8567-4d3f-80ca-5a372a92ff5b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -166,7 +178,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9:
   Stop
 # Program:
+<img width="1175" height="902" alt="WhatsApp Image 2026-12-20 at 1 24 59 PM" src="https://github.com/user-attachments/assets/0e8a0b51-951c-4e0a-89ec-b2dbec249c07" />
+
 # Output:
+<img width="1175" height="902" alt="WhatsApp Image 2026-12-20 at 1 24 59 PM" src="https://github.com/user-attachments/assets/5e86eb53-1d59-4748-8f0f-1e43181f8cd6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -202,7 +218,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1486" height="600" alt="WhatsApp Image 2026-12-20 at 1 25 00 PM" src="https://github.com/user-attachments/assets/9841ea09-49cb-4120-a147-2bed38643ad2" />
+
 # Output:
+<img width="1486" height="600" alt="WhatsApp Image 2026-12-20 at 1 25 00 PM" src="https://github.com/user-attachments/assets/2a2243d6-ea90-40e4-a2ed-0883955009b9" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
